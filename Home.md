@@ -7,4 +7,5 @@ gollum_wiki_group="www"
 
 # add -r
 # maybe add -u gollum
-# /usr/sbin/daemon -P /srv/run/gollum_wiki.pid -f bundle exec rackup
+
+sudo -EH -u root /usr/sbin/daemon -u git -P /srv/run/gollum_wiki.pid /srv/ruby/rbenv/shims/bundle exec rackup
