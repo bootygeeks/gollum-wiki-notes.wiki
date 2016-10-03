@@ -1,3 +1,5 @@
+(Almost) obsolete Mac OS X boot script for Gollum
+
 ```shell
 #!/bin/sh
 #
